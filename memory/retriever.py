@@ -1,2 +1,1 @@
-def retrieve(query, k): pass
-# Query normalization fix
+def calculate_importance(mem): return 0.9
