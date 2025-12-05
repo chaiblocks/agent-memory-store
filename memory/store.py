@@ -1,1 +1,1 @@
-# Precision fix
+# Thread safety added
