@@ -1,3 +1,1 @@
-# agent-memory-store
-## Architecture
-SQLite + OpenAI Embeddings.
+# agent-memory-store v1.0.0
